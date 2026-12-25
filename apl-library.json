@@ -1,0 +1,20 @@
+{
+  "name": "dbt_common",
+  "package": "dbt-common",
+  "version": "1.0.0",
+  "title": "مكتبة dbt_common للغة APL",
+  "description": "مكتبة dbt_common للغة APL. كلمات عربية للغة APL تلف حزمة dbt_common.",
+  "entry": "dbt_common_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dbt-common"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dbt_common"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dbt_common"
+}
